@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de Tempo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Contador</h1>
+
+        <div class="display" id="display">0</div>
+
+        <input 
+            type="number" 
+            id="inputTempo" 
+            placeholder="Tempo em segundos"
+            min="1"
+        >
+
+        <div class="botoes">
+            <button onclick="iniciar()">Iniciar</button>
+            <button onclick="pausar()">Pausar</button>
+            <button onclick="reiniciar()">Reiniciar</button>
+            <button onclick="mais30()">+30s</button>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
